@@ -1,0 +1,20 @@
+{
+  "name": "kairos",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Kairos — Local Job-Search Agent. Pulls openings from official job feeds, scores them against your resume, emails a daily top-10, and generates cover letters on demand.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "migrate": "node db/migrate.js",
+    "build:frontend": "cd frontend && npm install && npm run build"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.12.0"
+  }
+}
